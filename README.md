@@ -14,7 +14,7 @@ A classic 16-bit Real-Mode side-scrolling platformer built completely from scrat
 
 | Name | Roll Number | Modules Assigned | Responsibilities | 
 | ----- | ----- | ----- | ----- | 
-| **Aurang Zaib** | `25F-6535` | Modules 1 – 5 | `.COM` Skeleton & Constants, VGA Mode 13h Primitives, 60x12 Level Map & Tile Jump Table, Original Sprites (Mirroring & Clipping), 64 KB Off-Screen Frame Buffer | 
+| **Aurang Zaib** | `25F-6535` | Modules 1 – 5 | `.COM` Skeleton & Constants, VGA Mode 13h Primitives, 60x12 Level Map & Tile Jump Table, Original Sprites (Mirroring & Clipping), 64 KB Off-Screen Frame Buffer | detect hurdles
 | **Haris Altaf** | `25F-3010` | Modules 6 – 10 | One-Way Scrolling Camera, Custom `INT 09h` Keyboard ISR, `INT 1Ch` Timer Chaining & Game Clock, 8.8 Fixed-Point Physics, Axis-Separated Collision Detection | 
 | **Zohaib Hassan** | `25F-6044` | Modules 11 – 15 | Goomba & Koopa Troopa AI + Shell Physics, `?` Blocks / Bricks / Mushroom Power-Up, 32-Bit Score & HUD, Jump-Table State Machine, Win / Death / Clean Exit | 
 
